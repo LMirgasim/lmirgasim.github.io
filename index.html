@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <title>AzRAC Konfrans Proqramı - 14.03.2026</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:wght@700&display=swap');
+
+        /* Çap zamanı kənar boşluqları sıfırlayırıq */
+        @page { size: A4; margin: 0; }
+        
+        * { box-sizing: border-box; -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+
+        body { 
+            margin: 0; padding: 0; 
+            background: #f0f2f5; 
+            font-family: 'Montserrat', sans-serif;
+            display: flex; justify-content: center;
+        }
+
+        .page {
+            width: 210mm;
+            height: 297mm;
+            background: white;
+            padding: 15mm 20mm;
+            position: relative;
+            overflow: hidden;
+            border-left: 12px solid #002D62;
+        }
+
+        .header { 
+            text-align: center; 
+            border-bottom: 2px solid #002D62; 
+            margin-bottom: 20px; 
+            padding-bottom: 15px;
+        }
+        
+        .logo { font-family: 'Playfair Display', serif; font-size: 42px; color: #002D62; margin: 0; letter-spacing: 2px; }
+        
+        .title { 
+            font-size: 17px; font-weight: 700; color: #333; 
+            margin: 12px 0; line-height: 1.4; text-transform: uppercase;
+        }
+
+        .date-info { font-size: 15px; color: #00A3E0; font-weight: bold; }
+
+        table { width: 100%; border-collapse: collapse; margin-top: 15px; table-layout: fixed; }
+        
+        th { background: #002D62 !important; color: white !important; padding: 12px; font-size: 12px; text-transform: uppercase; }
+        
+        td { border: 1px solid #d1d5db; padding: 12px; font-size: 13px; vertical-align: middle; line-height: 1.4; }
+
+        .mod-row { background: #f1f5f9 !important; font-weight: bold; color: #002D62; }
+        
+        .time-col { width: 110px; text-align: center; font-weight: 700; background: #f8fafc; color: #002D62; }
+        
+        .speaker-col { width: 220px; font-style: italic; color: #374151; border-left: 3px solid #00A3E0; }
+
+        .hospital-name { display: block; font-size: 11px; color: #6b7280; font-weight: normal; margin-top: 4px; }
+
+        .break-row { background: #fffcf0 !important; text-align: center; font-weight: bold; font-size: 12px; color: #856404; height: 40px; }
+
+        [contenteditable="true"]:hover { background: #f0f9ff; outline: none; }
+
+        .footer { 
+            position: absolute; bottom: 15mm; left: 0; right: 0; 
+            text-align: center; font-size: 11px; color: #9ca3af; 
+        }
+
+        .controls { position: fixed; left: 20px; top: 20px; z-index: 100; }
+        .btn { background: #002D62; color: white; border: none; padding: 12px 24px; border-radius: 4px; cursor: pointer; font-weight: bold; box-shadow: 0 2px 5px rgba(0,0,0,0.2); }
+
+        @media print {
+            body { background: white; }
+            .page { margin: 0; border-shadow: none; }
+            .controls { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="controls no-print">
+    <button class="btn" onclick="window.print()">🖨️ PDF OLARAQ YADDA SAXLA</button>
+</div>
+
+<div class="page">
+    <div class="header">
+        <h1 class="logo">AzRAC</h1>
+        <div class="title" contenteditable="true">
+            Anesteziologiya və reanimasiyada mürəkkəb klinik vəziyyətlərin idarə olunması: müasir yanaşmalar
+        </div>
+        <div class="date-info">14.03.2026 | Liv Bona Dea Hospital</div>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th style="width: 110px;">Saat</th>
+                <th>Mövzu</th>
+                <th style="width: 220px;">Məruzəçi</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr class="mod-row">
+                <td colspan="3" contenteditable="true">MODERATORLAR: Təranə Göyuşova, Elxan Bəşirov</td>
+            </tr>
+            <tr>
+                <td class="time-col" contenteditable="true">09:30 - 10:00</td>
+                <td contenteditable="true">Massiv tromboemboliya</td>
+                <td class="speaker-col" contenteditable="true">
+                    Dr. Elxan Bəşirov
+                    <span class="hospital-name">Bakı Medikal Plaza</span>
+                </td>
+            </tr>
+            <tr>
+                <td class="time-col" contenteditable="true">10:00 - 10:30</td>
+                <td contenteditable="true">Hemodinamik qeyri-stabilliyin qiymətləndirilməsində PiCCO monitorinqinin rolu: klinik hal əsasında təhlil</td>
+                <td class="speaker-col" contenteditable="true">
+                    Dr. Afaq Əhmədova
+                    <span class="hospital-name">Liv Bonadea Hospital</span>
+                </td>
+            </tr>
+
+            <tr class="break-row">
+                <td colspan="3">☕ QƏHVƏ FASİLƏSİ (10:30 - 11:00)</td>
+            </tr>
+
+            <tr class="mod-row">
+                <td colspan="3" contenteditable="true">MODERATORLAR: Vüqar Abdulkərimov, Leyla Mirqasım</td>
+            </tr>
+            <tr>
+                <td class="time-col" contenteditable="true">11:00 - 11:30</td>
+                <td contenteditable="true">Bədxassəli Hipertermiya - bir anestezi Xəstəliyi. Klinik Hadisə və Son Yeniliklər.</td>
+                <td class="speaker-col" contenteditable="true">
+                    Dr. Vagif Nəbiyev
+                </td>
+            </tr>
+            <tr>
+                <td class="time-col" contenteditable="true">11:30 - 12:00</td>
+                <td contenteditable="true">Sitoreduktiv cərrahiyyədə HIPEC zamanı anestezioloji yanaşmalar: klinik təcrübəmiz</td>
+                <td class="speaker-col" contenteditable="true">
+                    Dr. Leyla Mirqasım
+                </td>
+            </tr>
+
+            <tr class="break-row">
+                <td colspan="3">🍽️ NAHAR FASİLƏSİ (12:00 - 13:00)</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="footer">
+        Azərbaycan Reanimatoloqlar və Anestezioloqlar Cəmiyyəti (AzRAC) – 2026 rəsmi konfrans proqramı
+    </div>
+</div>
+
+</body>
+</html>
